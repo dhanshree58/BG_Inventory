@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/etGodownName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Godown Name"/>
+
+    <EditText
+        android:id="@+id/etGodownAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Godown Address"
+        android:layout_marginTop="10dp"/>
+
+
+
+</LinearLayout>

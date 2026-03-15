@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_grey">
+
+    <!-- APP BAR -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fitsSystemWindows="true"
+        app:statusBarForeground="@color/Charcoal"
+        android:theme="@style/ThemeOverlay.MaterialComponents.Dark.ActionBar">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/colorPrimary"
+            app:title="Balu Gote and Sons"
+            app:titleTextColor="@android:color/white" />
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/topAppBar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/colorPrimary"
+            app:title="Add Product"
+            app:titleTextColor="@android:color/white" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <!-- FORM CONTENT -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Product Name -->
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Product Name"
+                android:textColor="@color/Charcoal"
+                android:textColorHint="@color/Charcoal"/>
+
+            <!-- Category -->
+            <EditText
+                android:id="@+id/etCategory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Category"
+                android:textColorHint="@color/Charcoal"
+                android:textColor="@color/Charcoal"/>
+
+            <!-- Quantity -->
+            <EditText
+                android:id="@+id/etQuantity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Quantity"
+                android:inputType="number"
+                android:textColorHint="@color/Charcoal"
+                android:textColor="@color/Charcoal"/>
+
+            <!-- Purchase Price -->
+            <EditText
+                android:id="@+id/etPurchase"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Purchase Price (optional)"
+                android:inputType="numberDecimal"
+                android:textColorHint="@color/Charcoal"
+                android:textColor="@color/Charcoal"/>
+
+            <!-- Selling Price -->
+            <EditText
+                android:id="@+id/etSelling"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Selling Price (optional)"
+                android:inputType="numberDecimal"
+                android:textColorHint="@color/Charcoal"
+                android:textColor="@color/Charcoal"/>
+
+            <!-- Low Stock Limit -->
+            <EditText
+                android:id="@+id/etLimit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Low Stock Limit"
+                android:inputType="number"
+                android:textColorHint="@color/Charcoal"
+                android:textColor="@color/Charcoal"/>
+
+            <!-- Save Button -->
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="SAVE PRODUCT"
+                android:textColor="@color/white"
+                android:layout_marginTop="16dp"/>
+
+            <Button
+                android:id="@+id/btnSelectGodown"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Select Godown"
+                android:textColor="@color/white"
+                android:layout_marginTop="12dp"/>
+
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
